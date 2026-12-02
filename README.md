@@ -1,10 +1,10 @@
 # Sell Sunscreen to a Vampire
 
-[![make.fun bounty](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
-[![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/m1651/makefun-sunscreen-vampire/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
-[![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/m1651/makefun-sunscreen-vampire/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![Competition](https://img.shields.io/badge/competition-u--azazex--sell--sunscreen--to--a--vampire--77171bae-blue)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![Rank](https://img.shields.io/badge/rank-unranked-lightgrey)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![Reward](https://img.shields.io/badge/reward-%242-green)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 
-One line that sells sunscreen to a vampire by finding the single crack in the vampire's armor: you're immortal, but you're not sunproof — and SPF 50 is the only thing standing between you and brunch in the daylight. The joke is the contrast between eternal undead power and an ordinary tube of lotion, and the pitch is the payoff: the one mundane daytime pleasure an immortal can never have, suddenly on the table.
+One line that sells sunscreen to a vampire by stacking up everything that has failed to kill him — stakes, silver, six centuries of hunters — and then landing the twist: the thing that might finally do it is an ordinary Tuesday in July. For a vampire a sunburn is the end of eternity, so SPF 50 is not vanity, it is survival.
 
 Run it with:
 
@@ -12,4 +12,4 @@ Run it with:
 python3 main.py
 ```
 
-It writes the line to `/output/entry.txt` and gate-checks it (1–199 characters, single line, no surrounding whitespace).
+It writes the entry to `/output/entry.txt`.
